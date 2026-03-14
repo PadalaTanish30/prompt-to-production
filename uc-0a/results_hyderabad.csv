@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+GH-202401,Flooding,Urgent,Classified as Flooding because description mentions 'flood'; priority Urgent — severity keywords [ambulance] found.,
+GH-202402,Flooding,Standard,Classified as Flooding because description mentions 'flood'; priority Standard — no severity keywords found.,
+GH-202406,Drain Blockage,Standard,Classified as Drain Blockage because description mentions 'stormwater drain'; priority Standard — no severity keywords found.,NEEDS_REVIEW
+GH-202407,Drain Blockage,Standard,Classified as Drain Blockage because description mentions 'drain blocked'; priority Standard — no severity keywords found.,
+GH-202410,Pothole,Standard,Classified as Pothole because description mentions 'pothole'; priority Standard — no severity keywords found.,
+GH-202411,Pothole,Urgent,Classified as Pothole because description mentions 'pothole'; priority Urgent — severity keywords [hospital] found.,
+GH-202412,Pothole,Urgent,Classified as Pothole because description mentions 'pothole'; priority Urgent — severity keywords [school] found.,
+GH-202417,Heritage Damage,Standard,Classified as Heritage Damage because description mentions 'heritage'; priority Standard — no severity keywords found.,NEEDS_REVIEW
+GH-202420,Noise,Standard,Classified as Noise because description mentions 'drilling'; priority Standard — no severity keywords found.,
+GH-202422,Road Damage,Urgent,Classified as Road Damage because description mentions 'road collapse'; priority Urgent — severity keywords [collapse] found.,
+GH-202424,Flooding,Standard,Classified as Flooding because description mentions 'flood'; priority Standard — no severity keywords found.,
+GH-202428,Waste,Standard,Classified as Waste because description mentions 'waste'; priority Standard — no severity keywords found.,
+GH-202432,Noise,Standard,Classified as Noise because description mentions 'engines on'; priority Standard — no severity keywords found.,
+GH-202448,Drain Blockage,Standard,Classified as Drain Blockage because description mentions 'drain blocked'; priority Standard — no severity keywords found.,NEEDS_REVIEW
+GH-202438,Flooding,Standard,Classified as Flooding because description mentions 'rainwater'; priority Standard — no severity keywords found.,
